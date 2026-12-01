@@ -1,10 +1,6 @@
 
  # **How to Prepare for a Technical Interview**
 
-## **A Transflower Mentor's Guide to Becoming Interview-Ready**
-
-# How to Prepare for a Technical Interview
-
 > *"Dear students, an interview is not about proving that you know everything. It is about demonstrating that you can think, learn, solve problems, build software, and become a valuable member of an engineering team."*\
 > — Mentor Ravi Tambade
 
@@ -123,8 +119,6 @@ In JavaScript and TypeScript:
 
 Your objective is not to become a walking programming-language encyclopedia. Your objective is to understand how to use the language to build solutions.
 
- 
-
 ## 4. Learn Git and Unix Fundamentals
 
 Software development does not happen in isolation. Developers work with source code repositories, terminals, build tools, deployment environments, and collaborative workflows.
@@ -224,8 +218,6 @@ INNER JOIN Orders
 
 Don't stop at writing queries. Understand why a database schema is designed in a particular way, why indexes are required, and how relationships are maintained.
 
- 
-
 ## 6. Understand Docker, Cloud Computing and DevOps
 
 Modern software engineering does not end when the code compiles. Applications must be packaged, configured, deployed, monitored, and maintained. Learn the basics of:
@@ -260,7 +252,6 @@ Application running in production
 
 You should be able to explain how your application moves from your laptop to a server. Even a small deployed application gives you valuable engineering experience.
 
- 
 
 ## 7. Learn Web Development Fundamentals
 
@@ -453,7 +444,6 @@ This transforms AI from an answer-generation tool into a learning partner.
 
 **AI can assist your preparation. Your understanding must remain your own.**
 
- 
 
 ## 12. Recommended Interview Preparation Resources
 
